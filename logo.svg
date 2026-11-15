@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <title>Limes</title>
+  <!-- App icon: the letter L drawn as coordinate axes, with y = k/x approaching it. lim → L. -->
+  <rect width="512" height="512" rx="112" fill="#10192B"/>
+  <path d="M 150 110 V 362 H 402" fill="none" stroke="#F3EFE6" stroke-width="44" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 206.0 115.6 L 207.8 123.2 L 209.6 130.5 L 211.5 137.7 L 213.5 144.6 L 215.5 151.3 L 217.6 157.8 L 219.7 164.1 L 222.0 170.2 L 224.2 176.1 L 226.6 181.9 L 229.0 187.4 L 231.6 192.8 L 234.2 198.0 L 236.8 203.1 L 239.6 208.0 L 242.5 212.7 L 245.4 217.3 L 248.4 221.8 L 251.6 226.1 L 254.8 230.3 L 258.1 234.4 L 261.6 238.3 L 265.1 242.1 L 268.8 245.8 L 272.6 249.4 L 276.5 252.9 L 280.5 256.3 L 284.7 259.5 L 288.9 262.7 L 293.4 265.7 L 297.9 268.7 L 302.6 271.6 L 307.5 274.4 L 312.5 277.1 L 317.7 279.7 L 323.0 282.2 L 328.5 284.7 L 334.2 287.1 L 340.1 289.4 L 346.1 291.6 L 352.4 293.8 L 358.8 295.9 L 365.5 297.9 L 372.3 299.9 L 379.4 301.8 L 386.7 303.7 L 394.2 305.5 L 402.0 307.2" fill="none" stroke="#B8E34D" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
